@@ -1,0 +1,11 @@
+:root{font-family:ui-rounded,"Segoe UI",sans-serif;color:#173a61;background:#e8f6ff}
+body{margin:0;min-height:100svh}
+.math-home,.math-week-links{box-sizing:border-box;width:min(1080px,94vw);margin:0 auto}
+.math-home{padding:clamp(24px,6vw,72px) 0;text-align:center}
+.math-home h1{margin:.2em 0 .65em;font-size:clamp(2rem,6vw,3.7rem)}
+.math-week-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:14px 0 5px}
+.math-level-links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.math-link{display:inline-flex;min-height:44px;align-items:center;justify-content:center;box-sizing:border-box;padding:8px 17px;border:3px solid #fff;border-radius:999px;color:#173a61;background:#c9eeff;box-shadow:0 4px 0 #79b4d2;text-decoration:none;font-weight:800}
+.math-link[aria-current=page]{background:#ffcf59;box-shadow:0 4px 0 #bf8b23}
+.math-link:focus-visible{outline:4px solid #176ac2;outline-offset:3px}
+.math-level-links .math-link{min-width:min(170px,100%);min-height:62px;font-size:1.15rem}
