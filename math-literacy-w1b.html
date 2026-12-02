@@ -11640,7 +11640,18 @@ function embed(id, wk){
     }catch(e){ console.warn('r2d boot', e); }
     setTimeout(function(){ ready=true; post(); },600);
   }
-  if(document.readyState==='complete') setTimeout(boot,300); else addEventListener('load',function(){ setTimeout(boot,300); });
+  if(wk==='1'&&(id==='ns1'||id==='ns2')){
+    // Start the board once the document is parsed. Artwork can finish loading separately.
+    if(document.readyState==='loading'){
+      addEventListener('DOMContentLoaded',function(){ setTimeout(boot,300); },{once:true});
+    }else{
+      setTimeout(boot,300);
+    }
+  }else if(document.readyState==='complete'){
+    setTimeout(boot,300);
+  }else{
+    addEventListener('load',function(){ setTimeout(boot,300); },{once:true});
+  }
   setInterval(post,400);
   /* ZC-32 T-31 */ if(true){ try{ var zcPq=0; new MutationObserver(function(){ if(zcPq) return; zcPq=1; requestAnimationFrame(function(){ zcPq=0; post(); }); }).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['hidden','class']}); }catch(e){} }
 }

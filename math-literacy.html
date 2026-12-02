@@ -11692,7 +11692,7 @@ function host(){
   function tileOf(id){ var r=null; ORDER.forEach(function(k){ (S[k].tiles||[]).forEach(function(t){ if(t.id===id) r=t; }); }); return r; }
   function frame(id){ if(frames[id]) return frames[id]; var f=document.createElement('iframe'); var t=tileOf(id);
     f.title=t?t.name:(S[id]||{}).label||id; f.allow='autoplay; fullscreen; microphone';   /* M10 P4 */
-    f.src=location.href.split('#')[0].split('?')[0].replace(/[^\/]*$/,(String(wkOpen)==='1'&&id!=='ns2')?((id!=='tm2'&&id!=='ns1'&&id!=='tm1')?'math-literacy-w1.html':'math-literacy-w1b.html'):'math-literacy-hyb2.html')+'?r2dembed='+encodeURIComponent(id)+'&r2dwk='+encodeURIComponent(wkOpen); f.dataset.id=id; stage.insertBefore(f,load); frames[id]=f; return f; }
+    f.src=location.href.split('#')[0].split('?')[0].replace(/[^\/]*$/,(String(wkOpen)==='1'&&id!=='ns2')?((id!=='tm2'&&id!=='ns1'&&id!=='tm1')?'math-literacy-w1.html':'math-literacy-w1b.html'):'math-literacy-hyb2.html')+'?r2dembed='+encodeURIComponent(id)+'&r2dwk='+encodeURIComponent(wkOpen)+(String(wkOpen)==='1'&&(id==='ns1'||id==='ns2')?'&rev=ns-start-20261202':''); f.dataset.id=id; stage.insertBefore(f,load); frames[id]=f; return f; }
   /* v2: a pause is called straight into the frame when the browser allows it (same page over http) so it lands on the click itself;
      otherwise (file://) it goes by message carrying the click time and the frame puts the video back to that moment */
   function send(id,cmd){ var f=frames[id]; if(!(f&&f.contentWindow)) return; var at=Date.now();
