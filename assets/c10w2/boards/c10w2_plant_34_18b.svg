@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect x="0" y="0" width="760" height="380" fill="#fffaf0" rx="18"/>
+<line x1="24" y1="362" x2="440" y2="362" stroke="#8a6a4a" stroke-width="6" stroke-linecap="round"/>
+<path d="M82 300 L96 362 L164 362 L178 300 Z" fill="#d9734a" stroke="#9c4a2a" stroke-width="4"/>
+<rect x="74" y="286" width="112" height="18" rx="5" fill="#e88a5e" stroke="#9c4a2a" stroke-width="4"/>
+<path d="M130 286 C127 242 134 248.39999999999998 130 194.39999999999998" fill="none" stroke="#3f9a3a" stroke-width="10" stroke-linecap="round"/>
+<path d="M130 252 C90 228 70 242 62 264 C86 272 112 266 130 252 Z" fill="#5cbf4a" stroke="#2f7a2a" stroke-width="3"/>
+<path d="M131 236.39999999999998 C172 210.39999999999998 194 224.39999999999998 200 244.39999999999998 C178 254.39999999999998 152 250.39999999999998 131 236.39999999999998 Z" fill="#5cbf4a" stroke="#2f7a2a" stroke-width="3"/>
+<circle cx="130" cy="187.39999999999998" r="15" fill="#ffd23f" stroke="#c99a10" stroke-width="3"/>
+<path d="M130 170.39999999999998 L130 93.19999999999999" stroke="#3f9a3a" stroke-width="8" stroke-dasharray="12 9" stroke-linecap="round" opacity=".55"/>
+<circle cx="130" cy="88.19999999999999" r="14" fill="none" stroke="#c99a10" stroke-width="3" stroke-dasharray="6 5" opacity=".75"/>
+<line x1="148" y1="172.39999999999998" x2="268" y2="178.39999999999998" stroke="#2b3a55" stroke-width="3" stroke-dasharray="8 7"/>
+<line x1="148" y1="83.19999999999999" x2="268" y2="81.19999999999999" stroke="#2b3a55" stroke-width="3" stroke-dasharray="8 7"/>
+<rect x="270" y="178.39999999999998" width="76" height="183.60000000000002" fill="#5cbf4a" stroke="#2f7a2a" stroke-width="4"/>
+<rect x="270" y="81.19999999999999" width="76" height="97.19999999999999" fill="#ffb44a" stroke="#c47a10" stroke-width="4"/>
+<text x="362" y="286.2" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="46" fill="#2f7a2a">34 cm</text>
+<text x="362" y="145.79999999999998" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="46" fill="#c47a10">+ 18 cm</text>
+<path d="M556 81.19999999999999 Q578 81.19999999999999 578 105.19999999999999 L578 209.6 Q578 221.6 596 221.6 Q578 221.6 578 233.6 L578 338 Q578 362 556 362" fill="none" stroke="#2b3a55" stroke-width="5" stroke-linecap="round"/>
+<text x="606" y="239.6" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="52" fill="#2b3a55">? cm</text>
+</svg>
