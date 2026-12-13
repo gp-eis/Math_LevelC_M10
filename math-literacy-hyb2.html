@@ -4478,7 +4478,7 @@ function host(){
   addEventListener('message',function(ev){ var d=ev.data||{}; if(d.r2d!=='state') return; var id=null;
     Object.keys(frames).forEach(function(k){ if(frames[k].contentWindow===ev.source) id=k; }); if(!id) return;
     var was=st[id]||{}; st[id]=d;
-    if(d.ready&&!was.ready&&shown===id) load.classList.remove('on');
+    if(d.ready&&!was.ready&&shown===id){ send(id,'resume'); load.classList.remove('on'); }
     if(d.ready&&!was.ready&&shown!==id) send(id,'pause');
     if(was.pres!==d.pres||was.ready!==d.ready||was.finished!==d.finished||was.ri!==d.ri||was.ribbon!==d.ribbon||(cur&&last[cur]===id&&!stripOpen)) render(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&api.open&&cur&&S[cur].tiles){ stripOpen=!stripOpen; render(); } });
