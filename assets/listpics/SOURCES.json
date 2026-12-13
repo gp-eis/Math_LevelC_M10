@@ -1,0 +1,32 @@
+{
+ "ns1": [
+  "c10w3/boards/c10w3_dots_3x2.svg",
+  "c10w3_ns1.svg",
+  2429
+ ],
+ "ns2": [
+  "c10w3/boards/c10w3_apples_4x2.png",
+  "c10w3_ns2.jpg",
+  10613
+ ],
+ "ca1": [
+  "c10w3/boards/c10w3_pat1.svg",
+  "c10w3_ca1.svg",
+  4324
+ ],
+ "ca2": [
+  "c10w3/boards/c10w3_clk_300.svg",
+  "c10w3_ca2.svg",
+  21438
+ ],
+ "tm1": [
+  "c10w3/boards/c10w3_snacks.png",
+  "c10w3_tm1.jpg",
+  8882
+ ],
+ "tm2": [
+  "c10w3/boards/c10w3_plates_4x3.png",
+  "c10w3_tm2.jpg",
+  10251
+ ]
+}
