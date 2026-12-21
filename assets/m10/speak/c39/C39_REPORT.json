@@ -1,0 +1,134 @@
+{
+ "w2_S2_ribbons_c39b.png": {
+  "sentence": "The B ribbon is longer.",
+  "want": [
+   5,
+   8
+  ],
+  "got": [
+   5,
+   8
+  ],
+  "count_ok": true,
+  "margins_LTRB": [
+   40,
+   70,
+   91,
+   77
+  ],
+  "margin_ok": true,
+  "how": "drawn by program in the book p12 colours; length = ribbon px from the start line (526, 841) / 105 px per cm"
+ },
+ "w2_S3_crayons_scale_c39b.png": {
+  "sentence": "Six crayons weigh thirty grams.",
+  "want": 6,
+  "got": 6,
+  "count_ok": true,
+  "margins_LTRB": [
+   280,
+   124,
+   279,
+   24
+  ],
+  "margin_ok": true,
+  "how": "crayon + scale body cut from c10w2_scale_crayon.png (the book p14 crayon art), plate bar redrawn inside the picture, dial 30 g; count = red crayon blobs above the plate"
+ },
+ "w2_S4_tens_ones_c39b.png": {
+  "sentence": "Thirty and seven make thirty-seven.",
+  "want": [
+   3,
+   30,
+   7
+  ],
+  "got": [
+   3,
+   30,
+   7
+  ],
+  "count_ok": true,
+  "margins_LTRB": [
+   60,
+   30,
+   117,
+   32
+  ],
+  "margin_ok": true,
+  "how": "drawn by program in the week 1 rods colours: 3 ten rods (each one unit, 10 squares) + 7 big ones, 30 and 7, arrow, 37; count = rods, unit squares, ones"
+ },
+ "w2_S5_seeds_left_c39b.png": {
+  "sentence": "Thirty-four seeds are left.",
+  "want": [
+   3,
+   4,
+   34
+  ],
+  "got": [
+   3,
+   4,
+   34
+  ],
+  "count_ok": true,
+  "margins_LTRB": [
+   40,
+   40,
+   51,
+   79
+  ],
+  "margin_ok": true,
+  "how": "drawn by program: 3 ten frames (one unit each, 10 seeds) + 4 big seeds = 34 (not 72, not 38); count = frames (drawn 3), big seeds, all seeds"
+ },
+ "w2_S6_plant_52cm_c39b.png": {
+  "sentence": "The plant is fifty-two centimeters tall.",
+  "want": 52.0,
+  "got": 52.0,
+  "count_ok": true,
+  "margins_LTRB": [
+   352,
+   42,
+   364,
+   25
+  ],
+  "margin_ok": true,
+  "how": "drawn by program (plant colours of c10w2_plant_34_18b.svg); count = plant top in cm on the drawn ruler (0 line = pot bottom)"
+ },
+ "w4_S5_most_fish_c39b.png": {
+  "sentence": "Dad has the most fish.",
+  "want": [
+   [
+    3,
+    4
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "got": [
+   [
+    3,
+    4
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "count_ok": true,
+  "margins_LTRB": [
+   34,
+   26,
+   41,
+   41
+  ],
+  "margin_ok": true,
+  "how": "rows: me 3 nets + 4 fish = 34, Ben 2 nets + 7 fish = 27, Dad 4 nets = 40 (40 red); net = c10w4_net.png (book p34 art), one net = 10 as the book says; no names (text rule); count = nets per row, big fish per row"
+ }
+}

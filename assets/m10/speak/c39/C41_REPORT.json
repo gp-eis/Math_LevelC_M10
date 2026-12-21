@@ -1,0 +1,56 @@
+{
+ "w2_S6_plant_52cm_c39c.png": {
+  "sentence": "The plant is fifty-two centimeters tall.",
+  "want": 52.0,
+  "got": 52.0,
+  "count_ok": true,
+  "margins_LTRB": [
+   352,
+   26,
+   364,
+   29
+  ],
+  "margin_ok": true,
+  "how": "drawn by program (plant colours of c10w2_plant_34_18b.svg); count = plant top in cm on the drawn ruler (0 line = the soil line, pot below it)"
+ },
+ "w4_S5_most_fish_c39c.png": {
+  "sentence": "Dad has the most fish.",
+  "want": [
+   [
+    3,
+    4
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "got": [
+   [
+    3,
+    4
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "count_ok": true,
+  "margins_LTRB": [
+   27,
+   26,
+   41,
+   41
+  ],
+  "margin_ok": true,
+  "how": "rows: me 3 nets + 4 fish = 34, Ben 2 nets + 7 fish = 27, Dad 4 nets = 40 (40 red); net = c10w4_net.png (book p34 art), one net = 10 as the book says; row labels I / Ben / Dad = the book p34 words (director allowed); count = nets per row, big fish per row"
+ }
+}
